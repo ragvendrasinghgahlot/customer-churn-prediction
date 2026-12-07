@@ -1,0 +1,14 @@
+Installed libraries:-
+	command:
+		python -m pip install pandas numpy matplotlib seaborn scikit-learn streamlit jupyter joblib
+	libraries:
+		pandas,
+		numpy,
+		matplotlib,
+		seaborn,
+		scikit-learn,
+		streamlit,
+		jupyter,
+		joblib.
+
+ 		
