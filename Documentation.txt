@@ -1,3 +1,4 @@
+7/12/26
 Installed libraries:-
 	command:
 		python -m pip install pandas numpy matplotlib seaborn scikit-learn streamlit jupyter joblib
@@ -10,5 +11,32 @@ Installed libraries:-
 		streamlit,
 		jupyter,
 		joblib.
+8/12/26
+simple machine learning code:
+	
+	import numpy as np
+	import matplotlib.pyplot as plt
+	from sklearn.linear_model import linear_regression
 
- 		
+	x = np.array([[1],[2],[3],[4],[5]])
+	y = np.array([20,30,40,50,60])
+	
+	print("exp:",x);
+	print("salary:",y);
+
+	model=Linearregression()
+	model.fit(x,y) 
+
+	print("Coefficient:",model.coef_)
+	print("Intercet:",model.intercept_)
+
+	prediction = model.predict([[6]])
+	print("prediction:",prediction[0]
+	
+	plt.scatter(x,y, label = "actual data")
+	plt.plot(x,model.predict(x),label = "regression")
+	plt.xlabel("exp")
+	plt.ylabel("salary")
+	plt.title("exp - salary")
+	plt.legend()
+	plt.show()		
