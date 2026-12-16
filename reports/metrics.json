@@ -1,0 +1,8 @@
+{
+    "Model": "Original Logistic Regression",
+    "Accuracy": 0.801277501774308,
+    "Precision": 0.6477987421383647,
+    "Recall": 0.5508021390374331,
+    "F1": 0.5953757225433526,
+    "ROC_AUC": 0.840858715027513
+}
