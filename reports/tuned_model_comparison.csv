@@ -1,0 +1,4 @@
+Models,ROC_AUC
+Original Logisitic Regression,0.8463631817605572
+Engineered Logisitic,0.8459542574460184
+Random Forest,0.8457174658273902
